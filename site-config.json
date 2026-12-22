@@ -1,0 +1,10 @@
+{
+  "notice": "Синтетичний домен .example; не подавати до Google.",
+  "baseUrl": "https://studio.example",
+  "publicPaths": [
+    "/",
+    "/services.html",
+    "/contacts.html"
+  ],
+  "excluded": []
+}
